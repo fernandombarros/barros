@@ -1,1 +1,9 @@
-
+{
+  "obras": [
+    {
+      "titulo": "Obra Exemplo",
+      "tecnica": "Óleo sobre tela, 2024",
+      "imagem": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&q=80&w=800"
+    }
+  ]
+}
