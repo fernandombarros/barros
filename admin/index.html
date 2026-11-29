@@ -1,1 +1,44 @@
-
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Barros</title>
+  
+  <!-- Configuração do Decap CMS embutida (substitui o config.yml) -->
+  <script>
+    window.CMS_CONFIG = `
+      backend:
+        name: github
+        repo: fernandombarros/barros
+        branch: main
+        auth_type: implicit
+        client_id: COLE_O_SEU_CLIENT_ID_AQUI
+      
+      media_folder: "img/pinturas"
+      public_folder: "/img/pinturas"
+      
+      collections:
+        - name: "galeria"
+          label: "Galeria de Obras"
+          file: "data/galeria.json"
+          format: "json"
+          fields:
+            - label: "Lista de Pinturas e Ilustrações"
+              name: "obras"
+              widget: "list"
+              summary: "{{fields.titulo}} ({{fields.tecnica}})"
+              fields:
+                - { label: "Título da Obra", name: "titulo", widget: "string" }
+                - { label: "Técnica e Ano", name: "tecnica", widget: "string", hint: "Ex: Óleo sobre tela, 2023" }
+                - { label: "Imagem da Obra", name: "imagem", widget: "image" }
+    `;
+  </script>
+  
+  <!-- Carrega o Decap CMS -->
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+</head>
+<body>
+  <!-- O CMS é injetado aqui automaticamente -->
+</body>
+</html>
